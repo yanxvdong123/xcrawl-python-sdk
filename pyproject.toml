@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xcrawl-scraper"
+version = "1.0.0"
+description = "Python SDK for XCrawl Web Scraping Proxy API — scrape web pages with auto IP rotation"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = ["requests>=2.28.0"]
+keywords = ["xcrawl", "web-scraping", "proxy", "scraper", "crawler"]
+
+[project.urls]
+Homepage = "https://github.com/yanxvdong123/xcrawl-python-sdk"
+Source = "https://github.com/yanxvdong123/xcrawl-python-sdk"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["xcrawl_scraper*"]
